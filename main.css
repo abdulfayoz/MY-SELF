@@ -1,0 +1,28 @@
+img{
+    width: 80px;
+height: 80px;
+top: 50px;
+left: 120px;
+border-radius: 84px;
+border-width: 10px;
+
+}
+body{
+    background-color: #347;
+}
+div{
+    background-color: #f3a;
+    width: 360px;
+height: 770px;
+top: 155px;
+left: 780px;
+border-radius: 20px;
+
+}
+h4{
+    width: 262px;
+height: 16px;
+top: 684px;
+left: 49px;
+
+}
